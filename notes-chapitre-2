@@ -1,21 +1,65 @@
 # Chapitre 2
-## Les types de connection console
-> ssh
+## Console connection types
+> ssh (secure shell login)
 
-secure shell login
+> ~~telnet~~ (depricated)
 
-> telnet
-
-ancêtre de ssh, aucune sécurité pendant la connection
-
-> aux
+> aux (only for command output)
 
 
-## Quelques émulateurs de terminal..
+## Popular terminal emulator
 * PuTTY
 * Tera Term
 * SecureCRT
 * HyperTerminal
 
-## Commandes unix pour cisco terminal
+## Basic cisco command...
+### setting up system
+```
+# display system time
+show clock
+
+# enter sudo mode
+enable
+
+# set system clock manually
+clock set hh:mm:ss {Month} dd yyyy
+```
+### connected interfaces
+
+```
+# show all connected interfaces
+show interface
+
+# show running protocol on interfaces
+ip int brief
+```
+### switch network configuration
+```
+# save current settings
+copy 
+
+# enter config setup
+config t
+
+# set static IP with submask (in config mode)
+ip adress {adressIP} {subMask}
+```
+### change port virtual terminal right
+
+```
+# select virtual terminal 0 to 4 to assign them to [...]
+line vty 0 4
+
+# set communication protocol for connection (ex... telnet)
+transport input {input}
+```
+
+### login as root user 
+
+```
+# chroot or runas for cisco
+login
+```
+
 
