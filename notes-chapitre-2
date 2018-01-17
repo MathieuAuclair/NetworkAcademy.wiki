@@ -1,0 +1,21 @@
+# Chapitre 2
+## Les types de connection console
+> ssh
+
+secure shell login
+
+> telnet
+
+ancêtre de ssh, aucune sécurité pendant la connection
+
+> aux
+
+
+## Quelques émulateurs de terminal..
+* PuTTY
+* Tera Term
+* SecureCRT
+* HyperTerminal
+
+## Commandes unix pour cisco terminal
+
