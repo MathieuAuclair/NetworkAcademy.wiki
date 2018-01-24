@@ -1,0 +1,1 @@
+![footerimg](https://www.councilofnonprofits.org/sites/default/files/resources-tools/images/feature-network-approach.jpg)
