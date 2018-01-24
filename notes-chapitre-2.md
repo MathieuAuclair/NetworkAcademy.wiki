@@ -42,6 +42,9 @@ copy
 # enter config setup
 config t
 
+# enter vlan config
+interface vlan 1
+
 # set static IP with submask (in config mode)
 ip adress {adressIP} {subMask}
 ```
@@ -61,5 +64,7 @@ transport input {input}
 # chroot or runas for cisco
 login
 ```
+
+
 
 
