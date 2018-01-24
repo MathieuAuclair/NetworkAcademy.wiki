@@ -1,1 +1,1 @@
-![footerimg](https://www.councilofnonprofits.org/sites/default/files/resources-tools/images/feature-network-approach.jpg)
+![footerimg](https://blog.zen.co.uk/wp-content/uploads/2016/09/Network-945x349.jpg)
