@@ -6,3 +6,7 @@
 [chapter 2](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-2)
 
 [chapter 3](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-3)
+
+[chapter 4](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-4)
+
+[chapter 5](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-5)

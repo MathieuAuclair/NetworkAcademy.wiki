@@ -43,7 +43,7 @@ copy
 config t
 
 # set static IP with submask (in config mode)
-ip adress {adressIP} {subMask}
+ip address {adressIP} {subMask}
 ```
 ### change port virtual terminal right
 
