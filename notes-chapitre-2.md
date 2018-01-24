@@ -47,6 +47,9 @@ interface vlan 1
 
 # set static IP with submask (in config mode)
 ip address {adressIP} {subMask}
+
+# show switch IP
+show ip interface
 ```
 ### change port virtual terminal right
 
