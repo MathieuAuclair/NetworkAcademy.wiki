@@ -27,6 +27,7 @@ enable secret {PASSWORD}
 
 #create/modify security message 
 banner motd {MESSAGE}
+
 ```
 
 ###
