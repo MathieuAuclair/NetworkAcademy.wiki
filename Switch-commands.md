@@ -1,4 +1,4 @@
-# Switch commands
+# Switch commands **WORK IN PROGRESS**
 
 ## Basics commands to configure switchs
 relate to [this](https://github.com/MathieuAuclair/NetworkAcademy/blob/master/VLAN.pkt) to see the network map
