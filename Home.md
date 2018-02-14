@@ -14,3 +14,11 @@
 [chapter 6](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-6)
 
 [chapter 7](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-7)
+
+[chapter 8](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-8)
+
+[chapter 9](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-9)
+
+[chapter 10](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-10)
+
+[chapter 11](https://github.com/MathieuAuclair/NetworkAcademy/wiki/notes-chapitre-11)
